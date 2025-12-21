@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/signupbkg"
+    android:padding="20dp"
+    tools:context=".SignupActivity">
+
+    <EditText
+        android:id="@+id/signupUsername"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="470dp"
+        android:layout_marginBottom="27dp"
+        android:hint="Username"
+        android:padding="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/signupPassword"
+        app:layout_constraintEnd_toEndOf="@+id/signupPassword"
+        app:layout_constraintStart_toStartOf="@+id/signupPassword"
+        app:layout_constraintTop_toTopOf="parent">
+
+    </EditText>
+
+    <EditText
+        android:id="@+id/signupPassword"
+        android:layout_width="347dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="29dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/singupButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/signupUsername"
+        tools:ignore="MissingConstraints">
+
+    </EditText>
+
+    <CheckBox
+        android:id="@+id/checkBoxActive"
+        android:layout_width="245dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="50dp"
+        android:text="Aceptas términos y condiciones"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/singupButton"
+        app:layout_constraintTop_toBottomOf="@+id/singupButton"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/singupButton"
+        android:layout_width="374dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="613dp"
+        android:layout_marginBottom="1dp"
+        android:onClick="onClickSignUp"
+        android:text="SIGN UP"
+        app:layout_constraintBottom_toTopOf="@+id/checkBoxActive"
+        app:layout_constraintEnd_toEndOf="@+id/signupPassword"
+        app:layout_constraintStart_toStartOf="@+id/signupPassword"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/singuptextView"
+        android:layout_width="368dp"
+        android:layout_height="27dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:layout_marginBottom="6dp"
+        android:gravity="center"
+        android:onClick="onClickTextView"
+        android:text="Already registered? Login"
+        android:textColor="@color/green"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/singupButton"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/singupButton"
+        app:layout_constraintTop_toBottomOf="@+id/singupButton"
+        app:layout_constraintVertical_bias="1.0" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
